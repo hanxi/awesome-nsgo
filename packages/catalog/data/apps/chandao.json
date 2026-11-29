@@ -1,0 +1,36 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "chandao",
+	"name": "禅道助手",
+	"author": "lrt8330",
+	"kind": "go",
+	"group": "dev",
+	"platforms": [
+		"win"
+	],
+	"url": "https://github.com/lrt8330/chandao",
+	"repo": "lrt8330/chandao",
+	"summary": {
+		"en": "Windows client for ZenTao tasks, stories and bugs, with change alerts.",
+		"zh-CN": "禅道 Windows 客户端，查看指派事项并弹窗提醒变化",
+		"zh-TW": "禪道 Windows 用戶端，查看指派事項並跳出變更提醒",
+		"ja": "ZenTao の Windows クライアント。担当のタスク、要望、バグと変更通知。",
+		"ko": "ZenTao용 Windows 앱. 배정된 작업, 요구사항, 버그와 변경 알림."
+	},
+	"description": {
+		"en": "A Windows client for ZenTao that lists the tasks, stories and bugs assigned to you by project, checks for recent changes in the background with pop-up alerts, and keeps their history for reports. Tasks and bugs can be started, finished, resolved or closed in the app without opening a browser. Written in Go with NSGo for Windows.",
+		"zh-CN": "禅道的 Windows 客户端，按项目查看指派给我的任务、需求和 Bug，后台轮询最近变化并弹窗提醒，变化存入本地历史并生成报表。任务和 Bug 的开始、完成、解决、关闭操作可在应用内完成，无需打开浏览器。用 NSGo 以 Go 编写，面向 Windows。",
+		"zh-TW": "禪道的 Windows 用戶端，依專案查看指派給我的任務、需求和 Bug，在背景輪詢最近變更並跳出通知，變更記錄存在本機供報表查詢。任務和 Bug 的開始、完成、解決、關閉操作可在應用程式內完成，不必開啟瀏覽器。以 NSGo 用 Go 撰寫，支援 Windows。",
+		"ja": "ZenTao（禅道）の Windows クライアントで、自分に割り当てられたタスク、要望、バグをプロジェクト別に表示し、バックグラウンドで最近の変更を確認して通知します。変更はローカルに履歴として残り、レポートで振り返れます。タスクやバグの開始、完了、解決、クローズもブラウザーを開かずにアプリ内で行えます。NSGo を使って Go で書かれた Windows 向けアプリです。",
+		"ko": "ZenTao용 Windows 클라이언트로, 배정된 작업, 요구사항, 버그를 프로젝트별로 보여 주고 백그라운드에서 최근 변경을 확인해 알림을 띄웁니다. 변경 내역은 로컬에 저장되어 보고서로 볼 수 있습니다. 작업과 버그의 시작, 완료, 해결, 종료도 브라우저 없이 앱 안에서 처리합니다. NSGo로 Go에서 작성한 Windows용 앱입니다."
+	},
+	"icon": {
+		"file": "chandao.webp"
+	},
+	"provisional": [
+		"icon",
+		"screenshot"
+	],
+	"screenshot": "chandao.webp",
+	"added": "2026-11-29T02:29:38Z"
+}
